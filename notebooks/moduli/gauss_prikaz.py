@@ -188,7 +188,7 @@ def visualize(colors, values=None, cmap='PRGn',f_precision=1, savepath='', fps=1
     ani = animation.FuncAnimation(fig, animate, np.arange(1, len(colors)),
                             interval=1000/fps, blit=True)
     if savepath:
-        writer = animation.PillowWriter(fps=fps, loop=0)
+        writer = animation.PillowWriter(fps=fps)
         ani.save(savepath, writer)
         
     return
